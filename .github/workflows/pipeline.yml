@@ -8,7 +8,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: Aarohij26/Exp-10
+  IMAGE_NAME: aarohij26/exp-10
 
 jobs:
   build-and-deploy:
